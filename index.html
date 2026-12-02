@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="Explore Power BI dashboards, SQL solutions, advanced DAX, data modeling, and business intelligence projects." />
-    <title>Gurpreet Singh — Lead Business Intelligence Specialist</title>
+	<meta name="description" content="Explore Power BI dashboards, SQL solutions, advanced DAX, star-schema data modeling, and business intelligence projects." />
+    <title>Gurpreet Singh — Senior Data Analyst & BI Analyst</title>
 
 	
 <!-- Open Graph: link preview metadata -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Gurpreet Singh | Data Analyst & BI Solutions Engineer">
-<meta property="og:description" content="Explore Power BI dashboards, SQL solutions, advanced DAX, data modeling, and business intelligence projects.">
+<meta property="og:title" content="Gurpreet Singh | Senior Data Analyst & BI Analyst">
+<meta property="og:description" content="Explore Power BI dashboards, SQL solutions, advanced DAX, star-schema data modeling, and business intelligence projects.">
 <meta property="og:url" content="https://gurpreet.dpdns.org/">
 <meta property="og:site_name" content="Gurpreet Singh | Analytics Portfolio">
 
@@ -23,7 +23,7 @@
 
 <!-- X (Twitter) sharing metadata -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gurpreet Singh | Data Analyst Portfolio">
+<meta name="twitter:title" content="Gurpreet Singh | Senior Data Analyst & BI Analyst">
 <meta name="twitter:description" content="Explore my analytics projects, dashboards and business intelligence solutions.">
 <meta name="twitter:image" content="https://gurpreet102.github.io/dataviz/og-preview.png">
 
@@ -171,6 +171,32 @@
         .section-title { font-size: 1.4rem; font-weight: 600; letter-spacing: -0.02em; color: var(--text-primary); margin-bottom: 0.35rem; }
         .section-subtitle { font-size: 0.82rem; color: var(--text-tertiary); font-family: 'Space Mono', monospace; }
 
+        /* DEMO VS PRODUCTION CALLOUT NOTE */
+        .showcase-note {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+            background-color: var(--bg-elevated);
+            border: 1px solid var(--line-subtle);
+            border-left: 3px solid var(--accent-warm);
+            border-radius: 6px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 2.25rem;
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+        }
+        .showcase-note i {
+            color: var(--accent-warm);
+            margin-top: 0.25rem;
+            font-size: 0.95rem;
+            flex-shrink: 0;
+        }
+        .showcase-note strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
         /* FILTER MENU */
         .filter-container {
             display: flex;
@@ -258,15 +284,11 @@
         .contact-val { font-family: 'Space Mono', monospace; font-size: 0.82rem; color: var(--text-secondary); }
 
         footer {
-            padding: 2.75rem 0;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
+            padding: 2.5rem 0;
+            text-align: center;
             font-family: 'Space Mono', monospace;
             font-size: 0.75rem;
             color: var(--text-tertiary);
-            flex-wrap: wrap;
-            gap: 0.5rem;
         }
 
         @media (max-width: 768px) {
@@ -319,7 +341,7 @@
             <div class="brand">Gurpreet Singh</div>
             <div class="nav-right">
                 <div class="availability">
-                    <span class="pulse-dot"></span> Available for BI Solutions & Data Analytics Roles
+                    <span class="pulse-dot"></span> Available for Senior Data Analyst &amp; BI Analyst Roles
                 </div>
                 <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle theme">
                     <i class="fa-solid fa-moon" id="themeIcon"></i>
@@ -329,16 +351,17 @@
 
         <!-- HERO SECTION -->
         <section class="hero">
-            <div class="hero-label">Data Architecture & Business Intelligence</div>
-            <h1>Lead Data Analyst &amp; BI Solutions Engineer</h1>
-            <p>Specializing in Power BI, advanced DAX, SQL, and star-schema data modeling. Building live MySQL-connected reporting systems that replace static spreadsheets and drive executive decision-making. <!-- <strong>7.5+ Years Experience</strong> | <strong>15+ Production Dashboards</strong> | <strong>50+ Enterprise Partners</strong> --> </p> 
+            <div class="hero-label">Data &amp; Business Intelligence Analytics</div>
+            <h1>Senior Data Analyst &amp; BI Analyst</h1>
+            <p>Specializing in Power BI, advanced DAX, SQL (MySQL), and star-schema data modeling. Building live MySQL-connected reporting systems and scheduled automations that replace static spreadsheets and drive leadership decisions.</p> 
             
             <div class="skills-row">
                 <span class="skill-item"><i class="fa-solid fa-chart-column" style="color: #f59e0b;"></i> Power BI</span>
                 <span class="skill-item"><i class="fa-solid fa-calculator" style="color: #38bdf8;"></i> DAX Modeling</span>
                 <span class="skill-item"><i class="fa-solid fa-chart-pie" style="color: #fb923c;"></i> Tableau</span>
-                <span class="skill-item"><i class="devicon-azuresqldatabase-plain" style="color: #60a5fa;"></i> SQL</span>
-                <span class="skill-item"><i class="fa-solid fa-diagram-project" style="color: #c084fc;"></i> Star-Schema ETL</span>
+                <span class="skill-item"><i class="devicon-azuresqldatabase-plain" style="color: #60a5fa;"></i> SQL (MySQL)</span>
+                <span class="skill-item"><i class="fa-solid fa-diagram-project" style="color: #c084fc;"></i> Star-Schema Modeling</span>
+                <span class="skill-item"><i class="fa-solid fa-gears" style="color: #34d399;"></i> Workflow automation using Make</span>
             </div>
         </section>
 
@@ -346,16 +369,16 @@
         <section class="section-padding">
             <div class="section-header">
                 <div class="section-title">Professional Experience</div>
-                <div class="section-subtitle">Career trajectory from operations support to enterprise BI architecture</div>
+                <div class="section-subtitle">Career trajectory across operations support, business analysis, and BI reporting</div>
             </div>
             
             <div style="display: flex; flex-direction: column; gap: 2rem; margin-top: 1.5rem;">
                 <div style="border-left: 2px solid var(--accent-warm); padding-left: 1.25rem;">
                     <div style="font-family: 'Space Mono', monospace; font-size: 0.78rem; color: var(--accent-warm); margin-bottom: 0.25rem;">Oct 2023 – Sep 2026</div>
-                    <div style="font-size: 1.1rem; font-weight: 600; color: var(--text-primary);">Senior Data Analyst &amp; BI Solutions Engineer</div>
+                    <div style="font-size: 1.1rem; font-weight: 600; color: var(--text-primary);">Senior Data Analyst &amp; BI Analyst</div>
                     <div style="font-size: 0.85rem; color: var(--text-tertiary); font-family: 'Space Mono', monospace; margin-bottom: 0.5rem;">Blackmelon Advance Technology Co. Pvt. Ltd. (Noida)</div>
                     <p style="font-size: 0.92rem; color: var(--text-secondary); font-weight: 300; line-height: 1.6;">
-                        Designed and deployed 15+ automated executive Power BI reporting systems connected directly to live MySQL production databases, eliminating manual Excel reporting. Engineered robust star-schema models, authoring complex DAX measures (time intelligence, calculation groups) and optimized backend SQL queries (CTEs, window functions).
+                        Built and owned 10+ automated executive Power BI reporting systems connected directly to live MySQL production databases, eliminating manual Excel reporting. Engineered star-schema models, wrote advanced DAX measures (time intelligence, calculation groups) and optimized backend SQL queries (CTEs, window functions), and built scheduled Make automations to deliver daily morning SQL reports to leadership.
                     </p>
                 </div>
                 <div style="border-left: 2px solid var(--line-medium); padding-left: 1.25rem;">
@@ -363,7 +386,7 @@
                     <div style="font-size: 1.1rem; font-weight: 600; color: var(--text-primary);">Technical Business Analyst &amp; Systems Specialist</div>
                     <div style="font-size: 0.85rem; color: var(--text-tertiary); font-family: 'Space Mono', monospace; margin-bottom: 0.5rem;">Blackmelon Advance Technology Co. Pvt. Ltd. (Noida)</div>
                     <p style="font-size: 0.92rem; color: var(--text-secondary); font-weight: 300; line-height: 1.6;">
-                        Served as primary liaison between executive business units and engineering teams, managing Jira user stories and sprint backlogs. Executed ad-hoc backend SQL extraction using complex joins and subqueries to audit CRM transactional logs.
+                        Served as primary liaison between business partners and engineering teams, gathering requirements and managing Jira user stories and UAT lifecycles. Executed ad-hoc backend SQL extraction using complex joins and subqueries to troubleshoot CRM workflows and audit transactional logs.
                     </p>
                 </div>
                 <div style="border-left: 2px solid var(--line-medium); padding-left: 1.25rem;">
@@ -371,7 +394,7 @@
                     <div style="font-size: 1.1rem; font-weight: 600; color: var(--text-primary);">Operations &amp; Partner Onboarding Specialist</div>
                     <div style="font-size: 0.85rem; color: var(--text-tertiary); font-family: 'Space Mono', monospace; margin-bottom: 0.5rem;">Blackmelon Advance Technology Co. Pvt. Ltd. (Noida)</div>
                     <p style="font-size: 0.92rem; color: var(--text-secondary); font-weight: 300; line-height: 1.6;">
-                        Managed technical onboarding and CRM integration for incoming SaaS brand partners across PAN-India networks, conducting system workflows and admin training.
+                        Managed end-to-end partner onboarding, CRM training, and L1 support across 50+ partnered service hubs and multiple SaaS brands, gathering user feedback to streamline requirement gathering.
                     </p>
                 </div>
             </div>
@@ -381,13 +404,21 @@
         <section class="section-padding">
             <div class="section-header">
                 <div class="section-title">Featured Analytics Case Studies</div>
-                <div class="section-subtitle">Interactive dashboards &amp; enterprise semantic models</div>
+                <div class="section-subtitle">Interactive sample dashboards &amp; semantic models</div>
+            </div>
+
+            <!-- CLEAR DISTINCTION NOTE: SAMPLE DEMOS VS LIVE PRODUCTION WORK -->
+            <div class="showcase-note" role="note" aria-label="Note on sample dashboards versus production systems">
+                <i class="fa-solid fa-circle-info"></i>
+                <div>
+                    <strong>Note:</strong> These interactive dashboards use sample datasets for public showcase; live production systems are detailed in my experience and resume.
+                </div>
             </div>
 
             <!-- SOFTWARE FILTER TABS -->
             <div class="filter-container">
                 <button class="filter-tab active-tab" onclick="filterProjects('all', this)">
-                    <i class="fa-solid fa-layer-group"></i> All Projects (5)
+                    <i class="fa-solid fa-layer-group"></i> All Sample Projects (5)
                 </button>
                 <button class="filter-tab" onclick="filterProjects('powerbi', this)">
                     <i class="fa-solid fa-chart-column" style="color: #f59e0b;"></i> Power BI (3)
@@ -401,7 +432,7 @@
             <div class="project-item" data-category="powerbi">
                 <div class="project-header">
                     <div class="project-title">1. ActiveLife Retail Sales &amp; Profitability Model</div>
-                    <div class="project-tags">Power BI &bull; Advanced DAX &bull; Star-Schema</div>
+                    <div class="project-tags">Sample Dataset &bull; Power BI &bull; Advanced DAX &bull; Star-Schema</div>
                 </div>
                 <p class="project-desc">
                     An executive retail analytical model tracking YTD sales, gross profit, gross margin, units sold, orders, and AOV against prior-year benchmarks. Implements YoY and PYTD time intelligence measures, sport and brand performance comparisons, regional revenue splits, and margin-vs-sales scatter evaluations with multi-dimension slicers.
@@ -422,10 +453,10 @@
             <div class="project-item" data-category="powerbi">
                 <div class="project-header">
                     <div class="project-title">2. Omnichannel Retail &amp; Margin Bleed Executive Model</div>
-                    <div class="project-tags">Power BI &bull; Advanced DAX &bull; Star-Schema</div>
+                    <div class="project-tags">Sample Dataset &bull; Power BI &bull; Advanced DAX &bull; Star-Schema</div>
                 </div>
                 <p class="project-desc">
-                    An enterprise analytical model tracking 10,000+ retail transactions across global channels. Implements year-over-year time intelligence measures, discount impact bleed analysis, and dynamic profit margin evaluations.
+                    An analytical model tracking 10,000+ retail transactions across global channels. Implements year-over-year time intelligence measures, discount impact bleed analysis, and dynamic profit margin evaluations.
                 </p>
                 <div class="project-viewport" style="height: 70vh; min-height: 480px; background: #fff;">
                     <iframe title="Retail Sales Fact" 
@@ -442,11 +473,11 @@
             <!-- PROJECT 3: POWER BI -->
             <div class="project-item" data-category="powerbi">
                 <div class="project-header">
-                    <div class="project-title">3. Enterprise Financial Reconciliation</div>
-                    <div class="project-tags">Power BI &bull; Calculation Groups &bull; Advanced DAX &bull; Star-Schema</div>
+                    <div class="project-title">3. Financial Reconciliation &amp; Variance Model</div>
+                    <div class="project-tags">Sample Dataset &bull; Power BI &bull; Calculation Groups &bull; Advanced DAX</div>
                 </div>
                 <p class="project-desc">
-                    Multi-entity P&amp;L consolidation featuring dynamic Actuals vs. Budget variance intelligence, customized waterfall margin bridges, and interactive hierarchical matrix reporting across global regions.
+                    Multi-entity P&amp;L consolidation featuring dynamic Actuals vs. Budget variance intelligence, customized waterfall margin bridges, and interactive hierarchical matrix reporting across regions.
                 </p>
                 <div class="project-viewport" style="height: 70vh; min-height: 480px; background: #fff;">
                     <iframe title="Enterprise Financial Performance" 
@@ -464,10 +495,10 @@
             <div class="project-item" data-category="tableau">
                 <div class="project-header">
                     <div class="project-title">4. HR Attrition &amp; Workforce Demographics Analytics</div>
-                    <div class="project-tags">Tableau Public &bull; HR Analytics &bull; Cohort Breakdown &bull; Matrix Evaluation</div>
+                    <div class="project-tags">Sample Dataset &bull; Tableau Public &bull; HR Analytics &bull; Cohort Breakdown</div>
                 </div>
                 <p class="project-desc">
-                    An executive HR analytical dashboard evaluating workforce attrition across 1000+ employee records. Features key metric KPIs, department-wise turnover breakdown, age-group binning, job satisfaction ratings matrix, and gender/education field segmentation.
+                    An HR analytical dashboard evaluating workforce attrition across 1,000+ employee records. Features key metric KPIs, department-wise turnover breakdown, age-group binning, job satisfaction ratings matrix, and gender/education field segmentation.
                 </p>
                 <div class="project-viewport" style="height: 70vh; min-height: 480px; background: #fff;">
                     <iframe src="https://public.tableau.com/views/HRAttritionAnalysis_17936969559140/Dashboard2?:embed=y&:showVizHome=no" 
@@ -483,10 +514,10 @@
             <div class="project-item" data-category="tableau">
                 <div class="project-header">
                     <div class="project-title">5. Superstore Sales Performance Analytics</div>
-                    <div class="project-tags">Tableau Public &bull; Dynamic Parameters &bull; Regional Mapping</div>
+                    <div class="project-tags">Sample Dataset &bull; Tableau Public &bull; Dynamic Parameters &bull; Regional Mapping</div>
                 </div>
                 <p class="project-desc">
-                    An interactive Tableau executive dashboard analyzing sales and orders across Indian territories. Features dynamic metric switching (Sales vs. Profit), segment filtering, customer revenue ranking, and product sub-category sales distribution.
+                    An interactive Tableau dashboard analyzing sales and orders across Indian territories. Features dynamic metric switching (Sales vs. Profit), segment filtering, customer revenue ranking, and product sub-category sales distribution.
                 </p>
                 <div class="project-viewport" style="height: 70vh; min-height: 480px; background: #fff;">
                     <iframe src="https://public.tableau.com/views/SuperstoreSalesDashboard_17930050991370/SuperStoreSalesDashboard?:embed=y&:showVizHome=no" 
@@ -503,10 +534,10 @@
         <section class="section-padding">
             <div class="section-header">
                 <div class="section-title">Background &amp; Capability</div>
-                <div class="section-subtitle">Engineering data into scalable business intelligence</div>
+                <div class="section-subtitle">Turning operational data into reliable business intelligence</div>
             </div>
             <p class="project-desc" style="margin-bottom: 2rem;">
-                With deep expertise in Power BI architecture and data analysis, I specialize in transforming messy enterprise records into fast, structured semantic layers. Fluent in DAX optimization, star-schema data warehousing, and executive storytelling in both Power BI and Tableau.
+                With 7+ years of experience across data analysis, BI reporting, and business operations, I specialize in transforming messy operational records into structured star-schema models and automated Power BI dashboards. Fluent in DAX optimization, SQL (MySQL), scheduled Make reporting automations, and stakeholder storytelling across Power BI, Tableau, and Excel.
             </p>
             <a href="resume.pdf" target="_blank" class="link-btn">
                 <i class="fa-solid fa-file-pdf"></i> Download Complete Resume (PDF)
@@ -547,8 +578,7 @@
 
         <!-- FOOTER -->
         <footer>
-            <span>&copy; 2026 Gurpreet Singh &bull; </span>
-            <span>Crafted with precision &amp; modern web standards</span>
+            &copy; 2026 Gurpreet Singh
         </footer>
     </div>
 
